@@ -1,0 +1,39 @@
+name: Update profile contribution matrix & writing
+
+on:
+  schedule:
+    # Daily at 06:17 UTC
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch public GitHub contribution calendar
+        run: python3 scripts/fetch_contributions.py
+
+      - name: Regenerate Camo-safe SVG art & contribution matrix
+        run: python3 scripts/generate_profile_svg.py
+
+      - name: Sync latest DEV.to & Medium posts
+        run: python3 scripts/fetch_posts.py
+
+      - name: Commit refreshed assets & README
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: refresh contribution matrix & writing [skip ci]"
+          file_pattern: "assets/*.svg data/contributions.json data/posts.json README.md"

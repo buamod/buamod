@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="280" viewBox="0 0 390 280" role="img" aria-label="buamod neofetch terminal info card">
+  <defs>
+    <linearGradient id="nfAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00ff48"/>
+      <stop offset="100%" stop-color="#18c964"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="390" height="280" rx="10" fill="#060c08"/>
+
+  <!-- Top macOS terminal bar -->
+  <path d="M10 0 H380 Q390 0 390 10 V26 H0 V10 Q0 0 10 0 Z" fill="#0b1710"/>
+  <line x1="0" y1="26" x2="390" y2="26" stroke="#19502c" stroke-width="1"/>
+  <circle cx="16" cy="13" r="4.5" fill="#ff5f56"/>
+  <circle cx="31" cy="13" r="4.5" fill="#ffbd2e"/>
+  <circle cx="46" cy="13" r="4.5" fill="#27c93f"/>
+  <text x="195" y="17" text-anchor="middle" fill="#6ba883" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5">buamod@m4-max: ~/npulab</text>
+
+  <!-- Command line -->
+  <text x="18" y="46" fill="#7ce69c" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5">
+    <tspan fill="#00ff48" font-weight="700">$</tspan> neofetch --verified
+  </text>
+
+  <!-- Left identity card / logo mark -->
+  <g transform="translate(20, 60)">
+    <rect width="76" height="76" rx="8" fill="#0a1e11" stroke="#00ff48" stroke-width="1.3"/>
+    <!-- Stylized NPU chip / Matrix IB monogram -->
+    <rect x="18" y="18" width="40" height="40" rx="4" fill="none" stroke="#00ff48" stroke-width="2"/>
+    <rect x="26" y="26" width="24" height="24" rx="2" fill="#00ff48" fill-opacity="0.22"/>
+    <text x="38" y="43" text-anchor="middle" fill="#00ff48" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="800">IB</text>
+    <!-- Chip pins -->
+    <g stroke="#7ce69c" stroke-width="1.6">
+      <line x1="24" y1="10" x2="24" y2="18"/><line x1="32" y1="10" x2="32" y2="18"/>
+      <line x1="40" y1="10" x2="40" y2="18"/><line x1="48" y1="10" x2="48" y2="18"/>
+      <line x1="24" y1="58" x2="24" y2="66"/><line x1="32" y1="58" x2="32" y2="66"/>
+      <line x1="40" y1="58" x2="40" y2="66"/><line x1="48" y1="58" x2="48" y2="66"/>
+      <line x1="10" y1="28" x2="18" y2="28"/><line x1="10" y1="38" x2="18" y2="38"/>
+      <line x1="10" y1="48" x2="18" y2="48"/><line x1="58" y1="28" x2="66" y2="28"/>
+      <line x1="58" y1="38" x2="66" y2="38"/><line x1="58" y1="48" x2="66" y2="48"/>
+    </g>
+  </g>
+
+  <!-- Color swatches row under logo -->
+  <g transform="translate(22, 148)">
+    <rect x="0" y="0" width="9" height="9" rx="2" fill="#00ff48"/>
+    <rect x="12" y="0" width="9" height="9" rx="2" fill="#18c964"/>
+    <rect x="24" y="0" width="9" height="9" rx="2" fill="#0b8f3a"/>
+    <rect x="36" y="0" width="9" height="9" rx="2" fill="#14522b"/>
+    <rect x="48" y="0" width="9" height="9" rx="2" fill="#0a2612"/>
+    <rect x="60" y="0" width="9" height="9" rx="2" fill="#6ba883"/>
+  </g>
+  <text x="22" y="170" fill="#6ba883" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5">M4 MAX · 38T NPU</text>
+
+  <!-- Telemetry rows -->
+  <g>
+    <text x="110" y="76" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11"><tspan fill="#00ff48" font-weight="700">OS</tspan><tspan fill="#6ba883"> : </tspan><tspan fill="#dffce8">macOS · Apple M4 Max</tspan></text>
+    <text x="110" y="100" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11"><tspan fill="#00ff48" font-weight="700">Shell</tspan><tspan fill="#6ba883"> : </tspan><tspan fill="#dffce8">zsh · tmux · neovim</tspan></text>
+    <text x="110" y="124" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11"><tspan fill="#00ff48" font-weight="700">Stack</tspan><tspan fill="#6ba883"> : </tspan><tspan fill="#dffce8">Rust · Swift 6 · TS</tspan></text>
+    <text x="110" y="148" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11"><tspan fill="#00ff48" font-weight="700">Focus</tspan><tspan fill="#6ba883"> : </tspan><tspan fill="#dffce8">Local AI · CoreML · NPU</tspan></text>
+    <text x="110" y="172" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11"><tspan fill="#00ff48" font-weight="700">Proof</tspan><tspan fill="#6ba883"> : </tspan><tspan fill="#dffce8">FastViT: 0.35ms ANE</tspan></text>
+    <text x="110" y="196" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11"><tspan fill="#00ff48" font-weight="700">Suite</tspan><tspan fill="#6ba883"> : </tspan><tspan fill="#dffce8">npulab · agentproof · sijil</tspan></text>
+    <text x="110" y="220" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11"><tspan fill="#00ff48" font-weight="700">Web</tspan><tspan fill="#6ba883"> : </tspan><tspan fill="#dffce8">github.com/buamod</tspan></text>
+  </g>
+
+  <!-- Prompt + blinking block cursor -->
+  <text x="18" y="256" fill="#7ce69c" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5">
+    <tspan fill="#00ff48" font-weight="700">$</tspan> <tspan>cat ~/.mission</tspan>
+  </text>
+  <rect x="176" y="245" width="8" height="13" fill="#00ff48">
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.48;0.5;0.98;1" dur="1.2s" begin="0.01s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Outer frame -->
+  <rect x="1" y="1" width="388" height="278" rx="10" fill="none" stroke="#1b5732" stroke-width="1.8"/>
+</svg>
