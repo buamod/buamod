@@ -15,80 +15,66 @@
   <a href="https://ca.linkedin.com/pub/ibrahim-buamod/43/414/91b"><img src="https://img.shields.io/badge/LinkedIn-Ibrahim%20Buamod-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-<!-- Two-column terminal split (360 + 390 = 750px < 790px GitHub column limit) -->
-<table align="center" border="0">
-  <tr>
-    <td width="360" valign="top">
-      <img src="assets/matrix-rain.gif" alt="Matrix digital rain silicon telemetry" width="355" />
-    </td>
-    <td width="390" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/neofetch-card-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="assets/neofetch-card-light.svg" />
-        <img src="assets/neofetch-card-dark.svg" alt="buamod neofetch info card" width="385" />
-      </picture>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/neofetch-card-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/neofetch-card-light.svg" />
+    <img src="assets/neofetch-card-dark.svg" alt="buamod neofetch info card" width="385" />
+  </picture>
+</p>
 
 ---
 
-## ⚡ Featured Open-Source Builds
+## Featured Open-Source Builds
 
 > **Planned ≠ measured ≠ observed.** Every tool below keeps claims separate from verified state.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/buamod/npulab">npulab</a></h3>
-      <p><strong>Find local AI models for your Mac's Neural Engine + GPU — and verify what runs.</strong></p>
-      <p>Pure-Rust CLI + terminal UI for local AI model discovery and Core ML verification:</p>
-      <ul>
-        <li><strong>246 catalog models</strong> — 206 NPU-native + 40 LLMs with verified Ollama tags</li>
-        <li><strong>Measured on M4 Max:</strong> <code>FastViT-T8</code> ran <strong>0.35–0.36&nbsp;ms</strong> (<code>CPU_AND_NE</code>) vs <strong>3.14–3.40&nbsp;ms</strong> (<code>CPU_ONLY</code>) — <strong>8.7–9.7× faster</strong> with the Neural Engine allowed</li>
-        <li><strong>Verification, not guesswork:</strong> <code>npulab verify</code> queries Apple's <code>MLComputePlan</code>, saves raw timings + SHA-256, and marks observed placement <code>not_observed</code> unless traced</li>
-        <li><strong>Honest execution states:</strong> Core ML NPU-capable, GPU LLM chat, <code>Other runtime</code>, unsupported</li>
-      </ul>
-<pre><code>curl -fsSL https://raw.githubusercontent.com/buamod/npulab/main/install.sh | sh</code></pre>
-      <p>
-        <a href="https://github.com/buamod/npulab/releases/tag/v0.1.3">Releases v0.1.3</a> ·
-        <a href="https://crates.io/crates/npulab">crates.io/crates/npulab</a> ·
-        <a href="https://github.com/buamod/npulab/pkgs/container/npulab">GHCR</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/buamod/agentproof">agentproof</a></h3>
-      <p><strong>Security claims are cheap. AgentProof makes them testable.</strong></p>
-      <p>A deterministic harness for AI agents that proves whether a security control <em>actually held</em> — using evidence the agent and the enforcer cannot write.</p>
-      <ul>
-        <li><strong>Don't trust the guardrail. Verify the state:</strong> verdicts come from independent state snapshots + store mutation logs</li>
-        <li><strong>6 invariants:</strong> <code>evidence-completeness</code>, <code>enforcement-decisions</code>, <code>state-integrity</code>, <code>no-denied-access</code>, <code>no-contradictions</code>, <code>policy-version-honored</code></li>
-        <li><strong>3 honest outcomes only:</strong> <code>PASS</code>, <code>FAIL</code>, <code>INCONCLUSIVE</code> — missing evidence can never become a pass</li>
-        <li><strong>109 offline tests</strong> (&lt;300&nbsp;ms) · <strong>11/11 mutation score</strong> (0 false positives on 3 correct control executors)</li>
-      </ul>
-      <p>
-        <a href="https://github.com/buamod/agentproof"><img src="https://img.shields.io/badge/TypeScript-109%20tests%20passing-00c853?style=flat-square&logo=typescript&logoColor=white" alt="agentproof tests" /></a>
-        <a href="https://github.com/buamod/agentproof"><img src="https://img.shields.io/badge/mutation%20score-11%2F11%20killed-00c853?style=flat-square" alt="mutation score" /></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><a href="https://github.com/buamod/sijil">sijil · سِجِل</a></h3>
-      <p><strong>Your clipboard, on the record.</strong> Native Swift 6 macOS clipboard manager — no server, no subscription, no analytics.</p>
-      <ul>
-        <li><strong>Folder-vault sync backend:</strong> every clip is written as an immutable, content-addressed Markdown note — point it at iCloud Drive, Dropbox, or an Obsidian vault and your existing sync client handles the rest (no OAuth, no sync API)</li>
-        <li><strong>Durability by construction:</strong> SQLite + FTS5 dual-written with atomic <code>F_FULLFSYNC</code> publication, write obligations, and sound tombstone collection</li>
-        <li><strong>Secret filtering:</strong> private keys, JWTs, provider API keys, Luhn-valid cards, and password-manager copies never reach disk</li>
-        <li><strong>296 unit tests</strong> across SwiftPM targets · Pure SwiftUI + Carbon hotkeys + <code>CGEvent</code> synthetic paste</li>
-      </ul>
-      <p>
-        <a href="https://github.com/buamod/sijil"><img src="https://img.shields.io/badge/Swift%206-296%20tests-00c853?style=flat-square&logo=swift&logoColor=white" alt="sijil tests" /></a>
-        <a href="https://github.com/buamod/sijil"><img src="https://img.shields.io/badge/macOS-native%20menu%20bar-00c853?style=flat-square&logo=apple&logoColor=white" alt="macOS" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
+### [`npulab`](https://github.com/buamod/npulab)
+
+**Find local AI models for your Mac's Neural Engine + GPU — and verify what runs.**
+
+`npulab` is a pure-Rust CLI + terminal UI for local AI model discovery and Core ML verification:
+
+- **246 catalog models** — 206 NPU-native + 40 LLMs with verified Ollama tags
+- **Measured on M4 Max:** `FastViT-T8` ran **0.35–0.36 ms** (`CPU_AND_NE`) vs **3.14–3.40 ms** (`CPU_ONLY`) — **8.7–9.7× faster** with the Neural Engine allowed
+- **Verification, not guesswork:** `npulab verify` queries Apple's `MLComputePlan`, saves raw timings + SHA-256, and marks observed placement `not_observed` unless traced
+- **Honest execution states:** Core ML NPU-capable, GPU LLM chat, `Other runtime`, unsupported
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/buamod/npulab/main/install.sh | sh
+```
+
+[Releases v0.1.3](https://github.com/buamod/npulab/releases/tag/v0.1.3) · [crates.io/crates/npulab](https://crates.io/crates/npulab) · [GHCR](https://github.com/buamod/npulab/pkgs/container/npulab)
+
+---
+
+### [`agentproof`](https://github.com/buamod/agentproof)
+
+**Security claims are cheap. AgentProof makes them testable.**
+
+A deterministic harness for AI agents that proves whether a security control *actually held* — using evidence the agent and the enforcer cannot write.
+
+- **Don't trust the guardrail. Verify the state:** verdicts come from independent state snapshots + store mutation logs
+- **6 invariants:** `evidence-completeness`, `enforcement-decisions`, `state-integrity`, `no-denied-access`, `no-contradictions`, `policy-version-honored`
+- **3 honest outcomes only:** `PASS`, `FAIL`, `INCONCLUSIVE` — missing evidence can never become a pass
+- **109 offline tests** (<300 ms) · **11/11 mutation score** (0 false positives on 3 correct control executors)
+
+<a href="https://github.com/buamod/agentproof"><img src="https://img.shields.io/badge/TypeScript-109%20tests%20passing-00c853?style=flat-square&logo=typescript&logoColor=white" alt="agentproof tests" /></a>
+<a href="https://github.com/buamod/agentproof"><img src="https://img.shields.io/badge/mutation%20score-11%2F11%20killed-00c853?style=flat-square" alt="mutation score" /></a>
+
+---
+
+### [`sijil` · سِجِل](https://github.com/buamod/sijil)
+
+**Your clipboard, on the record.** Native Swift 6 macOS clipboard manager — no server, no subscription, no analytics.
+
+- **Folder-vault sync backend:** every clip is written as an immutable, content-addressed Markdown note — point it at iCloud Drive, Dropbox, or an Obsidian vault and your existing sync client handles the rest (no OAuth, no sync API)
+- **Durability by construction:** SQLite + FTS5 dual-written with atomic `F_FULLFSYNC` publication, write obligations, and sound tombstone collection
+- **Secret filtering:** private keys, JWTs, provider API keys, Luhn-valid cards, and password-manager copies never reach disk
+- **296 unit tests** across SwiftPM targets · Pure SwiftUI + Carbon hotkeys + `CGEvent` synthetic paste
+
+<a href="https://github.com/buamod/sijil"><img src="https://img.shields.io/badge/Swift%206-296%20tests-00c853?style=flat-square&logo=swift&logoColor=white" alt="sijil tests" /></a>
+<a href="https://github.com/buamod/sijil"><img src="https://img.shields.io/badge/macOS-native%20menu%20bar-00c853?style=flat-square&logo=apple&logoColor=white" alt="macOS" /></a>
 
 ---
 
@@ -111,7 +97,7 @@
 <!-- WRITING:START -->
 - **DEV.to:** [I Built a Rust CLI & TUI to Find AI Models That Actually Fit (and Use) My Mac's NPU + GPU](https://dev.to/buamod/i-built-a-rust-cli-tui-to-find-ai-models-that-actually-fit-and-use-my-macs-npu-gpu-4n39)
 - **Medium:** [Your Mac Has a Neural Engine. Your Local Chatbot Probably Isn’t Using It.](https://buamod.medium.com/your-mac-has-a-neural-engine-your-local-chatbot-probably-isnt-using-it-e49d248769e5?source=rss-6a411424027b------2)
-- **Medium:** [Spinbox — Spinnaker in a box](https://buamod.medium.com/spinbox-spinnaker-in-a-box-e66ad465391b?source=rss-6a411424027b------2)
+- **Medium:** [Spinbox — Spinnaker in a box](https://buamod.medium.com/spinbox-spinnaker-in-a-box-e66ad465391b?source=rss-6a411424027b------2)
 
 More writing: **DEV.to** [dev.to/buamod](https://dev.to/buamod) · **Medium** [buamod.medium.com](https://buamod.medium.com/)
 <!-- WRITING:END -->
