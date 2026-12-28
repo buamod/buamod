@@ -96,6 +96,8 @@ A deterministic harness for AI agents that proves whether a security control *ac
 
 <!-- WRITING:START -->
 - **DEV.to:** [I Built a Rust CLI & TUI to Find AI Models That Actually Fit (and Use) My Mac's NPU + GPU](https://dev.to/buamod/i-built-a-rust-cli-tui-to-find-ai-models-that-actually-fit-and-use-my-macs-npu-gpu-4n39)
+- **Medium:** [Your Mac Has a Neural Engine. Your Local Chatbot Probably Isn’t Using It.](https://buamod.medium.com/your-mac-has-a-neural-engine-your-local-chatbot-probably-isnt-using-it-e49d248769e5?source=rss-6a411424027b------2)
+- **Medium:** [Spinbox — Spinnaker in a box](https://buamod.medium.com/spinbox-spinnaker-in-a-box-e66ad465391b?source=rss-6a411424027b------2)
 
 More writing: **DEV.to** [dev.to/buamod](https://dev.to/buamod) · **Medium** [buamod.medium.com](https://buamod.medium.com/)
 <!-- WRITING:END -->

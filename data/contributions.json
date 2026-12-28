@@ -1,6 +1,6 @@
 {
   "username": "buamod",
-  "total": 130,
+  "total": 134,
   "days": [
     {
       "date": "2025-12-28",
@@ -1824,15 +1824,20 @@
     },
     {
       "date": "2026-12-27",
+      "count": 4,
+      "level": 2
+    },
+    {
+      "date": "2026-12-28",
       "count": 0,
       "level": 0
     }
   ],
-  "longest_streak": 6,
+  "longest_streak": 7,
   "best_day": {
     "date": "2026-12-21",
     "count": 63,
     "level": 4
   },
-  "recent_18w_total": 130
+  "recent_18w_total": 134
 }
